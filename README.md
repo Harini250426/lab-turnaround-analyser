@@ -1,4 +1,4 @@
-# lab-turnaround-analyser
+# Lab-turnaround-analyser
 Excel dashboard analysing turnaround time and delays across 5000 lab samples
 
 An excel dashboard that analyses how long lab test reports take an where delays happen. It covers 5,000 samples across five departments.
